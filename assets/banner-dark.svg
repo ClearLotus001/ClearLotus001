@@ -1,176 +1,108 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="ClearLotus001 Cyber Lotus Dark Banner">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 246" width="900" height="246" role="img" aria-label="ClearLotus001 Warm Espresso Dark Banner">
   <defs>
-    <linearGradient id="bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0b1220"/>
-      <stop offset="52%" stop-color="#0f172a"/>
-      <stop offset="100%" stop-color="#0d1f22"/>
+    <linearGradient id="espresso-bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#211b17"/>
+      <stop offset="55%" stop-color="#261f1a"/>
+      <stop offset="100%" stop-color="#29211c"/>
     </linearGradient>
 
-    <radialGradient id="lotus-aura-dark" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.28"/>
-      <stop offset="55%" stop-color="#38bdf8" stop-opacity="0.1"/>
-      <stop offset="100%" stop-color="#0f172a" stop-opacity="0"/>
-    </radialGradient>
+    <pattern id="halftone-dark" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(28)">
+      <circle cx="4" cy="4" r="1.6" fill="#c9985a"/>
+    </pattern>
 
-    <linearGradient id="petal-center-dark" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#99f6e4"/>
-      <stop offset="55%" stop-color="#2dd4bf"/>
-      <stop offset="100%" stop-color="#0f766e"/>
+    <linearGradient id="mask-grad-dark" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="35%" stop-color="#ffffff" stop-opacity="0.04"/>
+      <stop offset="68%" stop-color="#ffffff" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.32"/>
     </linearGradient>
 
-    <linearGradient id="petal-side-dark" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#5eead4"/>
-      <stop offset="60%" stop-color="#2dd4bf"/>
-      <stop offset="100%" stop-color="#38bdf8"/>
-    </linearGradient>
-
-    <linearGradient id="petal-outer-dark" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.85"/>
-      <stop offset="100%" stop-color="#0d9488" stop-opacity="0.7"/>
-    </linearGradient>
-
-    <linearGradient id="grid-fade-dark" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.06"/>
-      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.1"/>
-      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0.02"/>
-    </linearGradient>
-
-    <filter id="glow-dark" x="-25%" y="-25%" width="150%" height="150%">
-      <feGaussianBlur stdDeviation="3.5" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
+    <mask id="halftone-mask-dark">
+      <rect x="12" y="28" width="844" height="190" rx="16" fill="url(#mask-grad-dark)"/>
+    </mask>
 
     <clipPath id="card-clip-dark">
-      <rect x="2" y="2" width="896" height="216" rx="16"/>
+      <rect x="12" y="28" width="844" height="190" rx="16"/>
     </clipPath>
 
     <style>
-      .mono {
-        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
-      }
       .sans {
-        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
       }
-      .lotus-float {
-        animation: float 5.5s ease-in-out infinite;
-        transform-origin: 155px 112px;
+      .go-a {
+        animation: menacing-a 4.2s ease-in-out infinite;
+        transform-origin: 790px 44px;
       }
-      .ripple-1 {
-        animation: ripple 4.8s ease-out infinite;
-        transform-origin: 155px 136px;
+      .go-b {
+        animation: menacing-b 4.6s ease-in-out 0.7s infinite;
+        transform-origin: 856px 104px;
       }
-      .ripple-2 {
-        animation: ripple 4.8s ease-out 1.6s infinite;
-        transform-origin: 155px 136px;
+      .go-c {
+        animation: menacing-c 4.0s ease-in-out 1.4s infinite;
+        transform-origin: 762px 186px;
       }
-      .ripple-3 {
-        animation: ripple 4.8s ease-out 3.2s infinite;
-        transform-origin: 155px 136px;
+      .go-d {
+        animation: menacing-d 4.8s ease-in-out 2.1s infinite;
+        transform-origin: 822px 218px;
       }
-      .pulse-dot {
-        animation: pulse 2.4s ease-in-out infinite;
-        transform-origin: 311px 168px;
+      @keyframes menacing-a {
+        0%, 100% { transform: translate(0px, 0px) rotate(-12deg); }
+        50% { transform: translate(-2px, -3px) rotate(-10deg); }
       }
-      .drift-a {
-        animation: drift 6.5s ease-in-out infinite;
+      @keyframes menacing-b {
+        0%, 100% { transform: translate(0px, 0px) rotate(8deg); }
+        50% { transform: translate(2px, -2.5px) rotate(10deg); }
       }
-      .drift-b {
-        animation: drift 7.5s ease-in-out 1.8s infinite;
+      @keyframes menacing-c {
+        0%, 100% { transform: translate(0px, 0px) rotate(-10deg); }
+        50% { transform: translate(-1.5px, -2.5px) rotate(-8deg); }
       }
-      .drift-c {
-        animation: drift 5.8s ease-in-out 0.9s infinite;
-      }
-      @keyframes float {
-        0%, 100% { transform: translateY(0px); }
-        50% { transform: translateY(-5px); }
-      }
-      @keyframes ripple {
-        0% { transform: scale(0.75); opacity: 0.55; }
-        100% { transform: scale(1.45); opacity: 0; }
-      }
-      @keyframes pulse {
-        0%, 100% { transform: scale(1); opacity: 1; }
-        50% { transform: scale(1.35); opacity: 0.45; }
-      }
-      @keyframes drift {
-        0%, 100% { transform: translateY(0px) translateX(0px); opacity: 0.4; }
-        50% { transform: translateY(-7px) translateX(3px); opacity: 0.95; }
+      @keyframes menacing-d {
+        0%, 100% { transform: translate(0px, 0px) rotate(6deg); }
+        50% { transform: translate(1.5px, -2px) rotate(8deg); }
       }
     </style>
   </defs>
 
+  <!-- Main Banner Card -->
   <g clip-path="url(#card-clip-dark)">
-    <!-- Card Background -->
-    <rect x="2" y="2" width="896" height="216" rx="16" fill="url(#bg-dark)"/>
+    <rect x="12" y="28" width="844" height="190" rx="16" fill="url(#espresso-bg-dark)"/>
+    <rect x="12" y="28" width="844" height="190" rx="16" fill="url(#halftone-dark)" mask="url(#halftone-mask-dark)"/>
+  </g>
+  <rect x="12" y="28" width="844" height="190" rx="16" fill="none" stroke="#4a3c32" stroke-width="1.4"/>
 
-    <!-- Subtle Cyber Grid -->
-    <g stroke="url(#grid-fade-dark)" stroke-width="1">
-      <line x1="0" y1="55" x2="900" y2="55"/>
-      <line x1="0" y1="110" x2="900" y2="110"/>
-      <line x1="0" y1="165" x2="900" y2="165"/>
-      <line x1="280" y1="0" x2="280" y2="220"/>
-      <line x1="560" y1="0" x2="560" y2="220"/>
-      <line x1="760" y1="0" x2="760" y2="220"/>
-    </g>
-
-    <!-- Aura Behind Lotus -->
-    <circle cx="155" cy="112" r="92" fill="url(#lotus-aura-dark)"/>
-
-    <!-- Concentric Water Ripples -->
-    <g fill="none" stroke="#2dd4bf" stroke-width="1.2">
-      <ellipse class="ripple-1" cx="155" cy="136" rx="68" ry="18" stroke-opacity="0.45"/>
-      <ellipse class="ripple-2" cx="155" cy="136" rx="68" ry="18" stroke-opacity="0.45"/>
-      <ellipse class="ripple-3" cx="155" cy="136" rx="68" ry="18" stroke-opacity="0.45"/>
-    </g>
-
-    <!-- Geometric Cyber Lotus Emblem -->
-    <g class="lotus-float" filter="url(#glow-dark)">
-      <!-- Base Pedestal Line -->
-      <path d="M105 138 Q155 148 205 138" fill="none" stroke="#5eead4" stroke-width="1.4" stroke-opacity="0.55" stroke-linecap="round"/>
-
-      <!-- Outer Petals -->
-      <path d="M155 136 C126 132 102 114 96 90 C120 92 140 108 155 136 Z" fill="url(#petal-outer-dark)" stroke="#5eead4" stroke-width="1" stroke-opacity="0.55"/>
-      <path d="M155 136 C184 132 208 114 214 90 C190 92 170 108 155 136 Z" fill="url(#petal-outer-dark)" stroke="#5eead4" stroke-width="1" stroke-opacity="0.55"/>
-
-      <!-- Inner Side Petals -->
-      <path d="M155 136 C130 124 116 96 122 68 C141 78 151 102 155 136 Z" fill="url(#petal-side-dark)" fill-opacity="0.88" stroke="#99f6e4" stroke-width="1" stroke-opacity="0.7"/>
-      <path d="M155 136 C180 124 194 96 188 68 C169 78 159 102 155 136 Z" fill="url(#petal-side-dark)" fill-opacity="0.88" stroke="#99f6e4" stroke-width="1" stroke-opacity="0.7"/>
-
-      <!-- Center Crown Petal -->
-      <path d="M155 50 C172 76 172 110 155 136 C138 110 138 76 155 50 Z" fill="url(#petal-center-dark)" stroke="#ccfbf1" stroke-width="1.2" stroke-opacity="0.85"/>
-
-      <!-- Cyber Core Diamond -->
-      <polygon points="155,86 161,98 155,110 149,98" fill="#f0fdfa" fill-opacity="0.85"/>
-    </g>
-
-    <!-- Floating Ambient Particles -->
-    <g fill="#5eead4">
-      <circle class="drift-a" cx="88" cy="58" r="2.2"/>
-      <circle class="drift-b" cx="222" cy="52" r="1.8" fill="#38bdf8"/>
-      <circle class="drift-c" cx="238" cy="112" r="2"/>
-      <circle class="drift-a" cx="820" cy="44" r="2" fill="#38bdf8"/>
-      <circle class="drift-b" cx="848" cy="158" r="2.4"/>
-      <circle class="drift-c" cx="786" cy="176" r="1.6"/>
-    </g>
-
-    <!-- Right Content Typography -->
-    <g>
-      <text x="296" y="64" class="mono" font-size="12" font-weight="600" letter-spacing="2.2" fill="#5eead4">CLEARLOTUS001 // PROFILE</text>
-
-      <text x="296" y="106" class="sans" font-size="34" font-weight="700" letter-spacing="-0.4" fill="#f0fdfa">Hi, I'm ClearLotus</text>
-
-      <text x="296" y="136" class="sans" font-size="15" font-weight="400" fill="#94a3b8">Building DevTools · Full-Stack TypeScript · Python &amp; AI Automation</text>
-
-      <!-- Status Pill -->
-      <rect x="296" y="154" width="276" height="28" rx="14" fill="#134e4a" fill-opacity="0.45" stroke="#2dd4bf" stroke-width="1" stroke-opacity="0.35"/>
-      <circle class="pulse-dot" cx="311" cy="168" r="4" fill="#2dd4bf"/>
-      <text x="325" y="172.5" class="mono" font-size="12" fill="#ccfbf1">Crafting Clean Tools &amp; AI Workflows</text>
-    </g>
+  <!-- Left Minimal Typography -->
+  <g>
+    <text x="56" y="114" class="sans" font-size="52" font-weight="800" letter-spacing="-1.2" fill="#f6ede3">ClearLotus</text>
+    <text x="58" y="154" class="sans" font-size="18" font-weight="500" fill="#b8a696">Windows DevTools · Full-Stack TypeScript · Python &amp; AI</text>
   </g>
 
-  <!-- Outer Card Border -->
-  <rect x="2" y="2" width="896" height="216" rx="16" fill="none" stroke="#2dd4bf" stroke-width="1.2" stroke-opacity="0.25"/>
+  <!-- Breaking-Frame Stylized JoJo Katakana "ゴゴゴゴ" -->
+  <!-- 1: Top-Right Large (Cinnamon Coral) -->
+  <g class="go-a" stroke="#140f0d" stroke-width="3" stroke-linejoin="round">
+    <polygon points="754,18 824,14 816,74 756,76 758,61 798,58 803,31 752,33" fill="#e27d58"/>
+    <polygon points="829,12 838,8 841,24 831,27" fill="#e27d58"/>
+    <polygon points="842,10 851,6 854,22 844,25" fill="#e27d58"/>
+  </g>
+
+  <!-- 2: Right-Edge Medium (Honey Gold) -->
+  <g class="go-b" stroke="#140f0d" stroke-width="2.8" stroke-linejoin="round">
+    <polygon points="818,82 872,78 865,128 820,130 822,117 851,115 855,92 816,95" fill="#f2b94b"/>
+    <polygon points="876,77 883,73 885,86 877,89" fill="#f2b94b"/>
+    <polygon points="887,75 894,71 896,84 888,87" fill="#f2b94b"/>
+  </g>
+
+  <!-- 3: Bottom-Right Medium-Small (Cinnamon Coral) -->
+  <g class="go-c" stroke="#140f0d" stroke-width="2.5" stroke-linejoin="round">
+    <polygon points="740,168 784,165 778,205 742,207 744,196 767,194 770,176 738,178" fill="#e27d58"/>
+    <polygon points="787,164 793,161 795,172 788,174" fill="#e27d58"/>
+    <polygon points="796,162 802,159 804,170 797,172" fill="#e27d58"/>
+  </g>
+
+  <!-- 4: Bottom-Edge Small (Honey Gold) -->
+  <g class="go-d" stroke="#140f0d" stroke-width="2.3" stroke-linejoin="round">
+    <polygon points="804,204 838,202 834,233 805,234 807,226 824,224 826,211 803,212" fill="#f2b94b"/>
+    <polygon points="841,201 846,198 847,207 842,209" fill="#f2b94b"/>
+    <polygon points="848,199 853,196 854,205 849,207" fill="#f2b94b"/>
+  </g>
 </svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 56" width="900" height="56" role="img" aria-label="To Be Continued Light Footer">
+  <defs>
+    <style>
+      .tbc-text {
+        font-family: Georgia, "Times New Roman", "Noto Serif", serif;
+        font-size: 16px;
+        font-weight: 700;
+        font-style: italic;
+        letter-spacing: 0.4px;
+      }
+      .tbc-wrap {
+        animation: tbc-nudge 4.5s ease-in-out infinite;
+      }
+      @keyframes tbc-nudge {
+        0%, 100% { transform: translateX(0px); }
+        50% { transform: translateX(-2.5px); }
+      }
+    </style>
+  </defs>
+
+  <g class="tbc-wrap">
+    <!-- Classic JoJo Left-Pointing Ribbon Arrow -->
+    <polygon points="318,28 346,10 346,17 536,17 528,39 346,39 346,46" fill="#f2e2c4" stroke="#362a26" stroke-width="1.8" stroke-linejoin="round"/>
+    <!-- Signature Slanted Tail Stripes -->
+    <polygon points="544,17 553,17 545,39 536,39" fill="#f2e2c4" stroke="#362a26" stroke-width="1.8" stroke-linejoin="round"/>
+    <polygon points="561,17 572,17 564,28 572,39 553,39" fill="#f2e2c4" stroke="#362a26" stroke-width="1.8" stroke-linejoin="round"/>
+
+    <!-- Triangle Marker + Text -->
+    <polygon points="354,28 364,22.5 364,33.5" fill="#2c221e"/>
+    <text x="446" y="33" text-anchor="middle" class="tbc-text" fill="#2c221e">To Be Continued</text>
+  </g>
+</svg>
